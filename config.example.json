@@ -1,0 +1,25 @@
+{
+  "schedule_dir": "",
+  "recent_dirs": [],
+  "base_url": "http://127.0.0.1:8000/v1",
+  "api_key": "YOUR_API_KEY",
+  "model_name": "qwen2.5-7b-instruct",
+  "reminder_times": ["08:45", "14:15"],
+  "request_timeout": 20,
+  "poll_interval_seconds": 20,
+  "theme": "dark",
+  "butler_write_enabled": false,
+  "max_context_chars": 8000,
+  "default_chat_scope": "folder",
+  "max_output_tokens": 4096,
+  "active_model_id": "default",
+  "models": [
+    {
+      "id": "default",
+      "name": "本地 / 内网模型",
+      "base_url": "http://127.0.0.1:8000/v1",
+      "api_key": "",
+      "model_name": "qwen2.5-7b-instruct"
+    }
+  ]
+}
